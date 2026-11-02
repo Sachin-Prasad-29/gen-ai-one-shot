@@ -1,0 +1,26 @@
+[project]
+name = "gen-ai-one-shot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "sachin", email = "skpkorba9009@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "langchain>=1.4.7",
+    "langchain-community>=0.4.2",
+    "langchain-google-genai>=4.4.2",
+    "langchain-google-vertexai>=3.2.5",
+    "langchain-groq>=1.1.3",
+    "langchain-openai>=1.7.3",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+gen-ai-one-shot = "gen_ai_one_shot:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
