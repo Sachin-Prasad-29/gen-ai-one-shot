@@ -1,0 +1,9 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://openrouter.ai/api",
+    "ANTHROPIC_AUTH_TOKEN": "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",
+    "ANTHROPIC_API_KEY": "",
+    "ANTHROPIC_MODEL":"nvidia/nemotron-3.5-lightning:free",
+    "CLAUDE_CODE_DISABLE_UNKNOWN_MODEL_WINDOW_ENFORCEMENT": "1"
+  }
+}

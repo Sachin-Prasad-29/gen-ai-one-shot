@@ -1,4 +1,9 @@
 langchain
+fastapi
+uvicorn[standard]
+pydantic
+email-validator
+email-validator
 langchain-community
 langchain-openai
 langchain-groq
@@ -6,3 +11,4 @@ python-dotenv
 langchain-google-genai
 ipykernel
 langchain-google-vertexai
+langchain-openrouter
